@@ -1,0 +1,17 @@
+Debt Reset Ireland — Debt Management update (V4)
+
+Included:
+- Debt type selector: credit card, personal loan, car finance/HP, PCP, overdraft, other.
+- Original balance stored separately from current outstanding balance.
+- Existing saved debts are migrated in-place: original balance defaults to the current balance and type defaults to Other.
+- Debt cards show type, APR, minimum payment, due day, outstanding balance and repaid progress.
+- Edit debt details with validation.
+- Delete debt removes its linked repayment history and linked transaction entries after confirmation.
+- Snowball/Avalanche ranking responds immediately to strategy selection.
+- Service worker cache version updated to avoid serving the prior cached interface.
+
+Important:
+- This is a local-storage PWA update, not a native iOS/App Store build.
+- Existing data is stored in the browser on the device. Export a backup before replacing files.
+- Interest projections are estimates and do not replace lender statements. Repayment entry currently reduces principal balance by the entered amount; it does not separately model interest/fees charged by a lender.
+- Test with fictional debts first.
